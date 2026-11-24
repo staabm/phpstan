@@ -1,0 +1,23 @@
+.github/workflows/other-tests.yml
+  s_3387da12522943::t_399894acc1fcb5 186-191
+e2e/bug-15813/phpstan.neon
+  s_3387da12522943::t_399894acc1fcb5 1-5
+e2e/bug-15813/test.php
+  s_3387da12522943::t_399894acc1fcb5 1-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4ce6884ddaf9d8cf2d666ed6695386ec6e0843c0",
+  "prompts": {},
+  "sessions": {
+    "s_3387da12522943": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "54be3680-ab8e-4d05-9a9e-beef78106305",
+        "model": "unknown"
+      },
+      "human_author": "Markus Staab <markus.staab@redaxo.de>"
+    }
+  }
+}
