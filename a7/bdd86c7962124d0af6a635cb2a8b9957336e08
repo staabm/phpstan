@@ -1,0 +1,14 @@
+.github/workflows/integration-tests.yml
+  h_53f8f6db02589e 217,783
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a7bdd86c7962124d0af6a635cb2a8b9957336e08",
+  "prompts": {},
+  "humans": {
+    "h_53f8f6db02589e": {
+      "author": "Markus Staab <markus.staab@redaxo.de>"
+    }
+  }
+}
